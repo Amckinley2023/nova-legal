@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Nova — Privacy Policy</title>
+<title>Freer — Privacy Policy</title>
 <style>
   :root {
     --bg: #111111;
@@ -59,33 +59,34 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="logo">Nova</div>
+    <div class="logo">Freer</div>
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: June 16, 2026</div>
+    <div class="updated">Last updated: July 28, 2026</div>
   </header>
 
-  <p>Nova is an app that helps you move past nicotine and vaping, one urge at a time. This policy explains what information Nova collects, why, where it goes, and the control you have over it. It is written to be read, not to hide things.</p>
+  <p>Freer is an app that helps you move past nicotine and vaping, one urge at a time. This policy explains what information Freer collects, why, where it goes, and the control you have over it. It is written to be read, not to hide things.</p>
 
-  <p class="muted">Nova is operated by the developer of Nova ("we," "us"). If you have questions, contact us at <a href="mailto:novaapp.hq@gmail.com">novaapp.hq@gmail.com</a>.</p>
+  <p class="muted">Freer is operated by the developer of Freer ("we," "us"). If you have questions, contact us at <a href="mailto:freer.app.support@gmail.com">freer.app.support@gmail.com</a>.</p>
 
   <div class="card">
     <h3>The short version</h3>
     <ul>
       <li>We collect the information you give us during setup and as you use the app, including health-related information about your nicotine use and urges.</li>
       <li>Your data is stored in Google Firebase and used to run the app and show you your progress.</li>
+      <li>We use Firebase Crashlytics to collect crash reports so we can fix stability problems, and — if you turn them on — we send you push notifications you choose to receive.</li>
       <li>We do <strong>not</strong> use tracking, advertising identifiers, or ad networks. We do not sell your data.</li>
       <li>You can reset your history or delete your account and all associated data from inside the app at any time.</li>
-      <li>Nova is intended for adults 18 and older.</li>
+      <li>Freer is intended for adults 18 and older.</li>
     </ul>
   </div>
 
   <h2>1. Information we collect</h2>
 
   <h3>Account information</h3>
-  <p>When you create an account, we collect your email address, your name or display name, and a unique account identifier. If you sign in with Google, Google provides us a sign-in token to create your account; we do not receive your Google password.</p>
+  <p>When you create an account, we collect your email address, your name or display name, and a unique account identifier. You can create your account with an email and password, with Sign in with Apple, or with Google. When you use Sign in with Apple or Google, that provider gives us a sign-in token to create your account; we never receive your Apple or Google password. If you use Sign in with Apple and choose "Hide My Email," Apple provides us a private relay email address instead of your personal one.</p>
 
   <h3>Health and nicotine-use information</h3>
-  <p>Because Nova helps you reduce and stop nicotine use, some of the information you provide is health-related. During setup and ongoing use, you may provide:</p>
+  <p>Because Freer helps you reduce and stop nicotine use, some of the information you provide is health-related. During setup and ongoing use, you may provide:</p>
   <ul>
     <li>Your nicotine and vaping usage and history, and how much you spend on it.</li>
     <li>Self-reported mental, physical, and lifestyle effects you associate with nicotine use.</li>
@@ -95,7 +96,13 @@
   <p>We treat this as sensitive information. It is used only to operate the app and show you your own progress. It is never used for advertising and is never sold.</p>
 
   <h3>Usage information</h3>
-  <p>We record how you interact with the app — for example, opening the app, starting an urge support session, completing a breathing exercise, and which screens you visit — so the experience works correctly and so we can understand, in aggregate, how the app is being used. This information is stored in your own account record and is not shared with advertising or analytics networks. Nova does not use the Firebase Analytics, Crashlytics, or any third-party tracking SDK.</p>
+  <p>We record how you interact with the app — for example, opening the app, starting an urge support session, completing a breathing exercise, and which screens you visit — so the experience works correctly and so we can understand, in aggregate, how the app is being used. This information is stored in your own account record and is not shared with advertising or analytics networks. Freer does not use Firebase Analytics, advertising identifiers, or any third-party advertising or cross-app tracking SDK.</p>
+
+  <h3>Crash and diagnostic information</h3>
+  <p>Freer uses Firebase Crashlytics to collect crash reports and basic diagnostic information — such as your device model, operating system version, and the state of the app at the time of a crash — so we can find and fix stability problems. This is used only to keep the app working reliably. It is never used for advertising and is never sold.</p>
+
+  <h3>Push notifications</h3>
+  <p>If you turn on notifications, we register a device push token (through Apple Push Notification service and Firebase Cloud Messaging) so we can send you the reminders and milestone notifications you enable — for example, celebrating when you get through your 1st, 10th, 50th, or 100th urge. The token is tied to your account and is deleted when you delete your account. You can turn notifications off at any time in your iOS Settings.</p>
 
   <h3>Subscription information</h3>
   <p>If you purchase a subscription, the purchase is processed by Apple and managed through RevenueCat, our subscription provider. We receive your subscription status and a purchase identifier so we can unlock paid features. We never receive your full payment card details, and we do not send your email, name, or health information to RevenueCat.</p>
@@ -105,7 +112,9 @@
     <li>To create and maintain your account.</li>
     <li>To run the app's core features — tracking your progress, showing your streak and stats, and guiding you through urges.</li>
     <li>To process and unlock your subscription.</li>
-    <li>To understand, in aggregate, how Nova is used so we can improve it.</li>
+    <li>To send you the reminders and milestone notifications you turn on.</li>
+    <li>To detect, diagnose, and fix crashes and technical problems.</li>
+    <li>To understand, in aggregate, how Freer is used so we can improve it.</li>
   </ul>
   <p>We do not use your information for advertising, profiling for ads, or any form of cross-app or cross-site tracking.</p>
 
@@ -114,8 +123,9 @@
   <table>
     <tr><th>Provider</th><th>What it handles</th></tr>
     <tr><td>Google Firebase (Auth &amp; Firestore)</td><td>Account sign-in and secure storage of your app data.</td></tr>
+    <tr><td>Google Firebase (Crashlytics &amp; Cloud Messaging)</td><td>Crash reporting and delivery of push notifications.</td></tr>
     <tr><td>RevenueCat</td><td>Managing your subscription status.</td></tr>
-    <tr><td>Apple</td><td>Processing your subscription purchase.</td></tr>
+    <tr><td>Apple</td><td>Sign in with Apple and processing your subscription purchase.</td></tr>
   </table>
   <p class="muted">Each provider handles data under its own privacy policy: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase</a>, <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a>.</p>
 
@@ -128,7 +138,7 @@
   <p>Deleting your account from inside the app permanently removes everything associated with you — your profile, your setup answers, your full urge and activity history, and your sign-in credentials. This cannot be undone.</p>
 
   <h3>Access and questions</h3>
-  <p>To request a copy of your data or ask any privacy question, email <a href="mailto:novaapp.hq@gmail.com">novaapp.hq@gmail.com</a>.</p>
+  <p>To request a copy of your data or ask any privacy question, email <a href="mailto:freer.app.support@gmail.com">freer.app.support@gmail.com</a>.</p>
 
   <h2>5. Data retention</h2>
   <p>We keep your information for as long as your account exists. When you delete your account, or delete specific data using the controls above, that data is removed from our active systems. Backups maintained by our service providers may persist for a limited period under their standard retention practices.</p>
@@ -137,17 +147,17 @@
   <p>Your data is stored on Google Firebase's secured infrastructure and is access-controlled so that your account data is associated with your account. No method of transmission or storage is completely secure, but we work to protect your information and limit access to it.</p>
 
   <h2>7. Children</h2>
-  <p>Nova is intended for adults aged 18 and older and is not directed to children. We do not knowingly collect information from anyone under 18. If you believe a minor has provided us information, contact us and we will remove it.</p>
+  <p>Freer is intended for adults aged 18 and older and is not directed to children. We do not knowingly collect information from anyone under 18. If you believe a minor has provided us information, contact us and we will remove it.</p>
 
   <h2>8. Changes to this policy</h2>
   <p>We may update this policy as the app evolves. When we do, we will revise the "Last updated" date above. Material changes will be communicated in the app where appropriate.</p>
 
   <h2>9. Contact</h2>
-  <p>Questions about this policy or your data: <a href="mailto:novaapp.hq@gmail.com">novaapp.hq@gmail.com</a>.</p>
+  <p>Questions about this policy or your data: <a href="mailto:freer.app.support@gmail.com">freer.app.support@gmail.com</a>.</p>
 
   <hr class="divider" />
   <footer>
-    © 2026 Nova. This policy describes current practices and may be updated as the app changes.
+    © 2026 Freer. This policy describes current practices and may be updated as the app changes.
   </footer>
 </div>
 </body>
